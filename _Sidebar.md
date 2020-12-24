@@ -1,5 +1,6 @@
   * [Home](./Home)
   * [Configuration](./Configuration)
+      * [Python](./Python)
   * [Hardware](./Hardware)
       * [Controller](./Controller)
   * [Software](./Software)
