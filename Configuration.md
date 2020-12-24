@@ -47,6 +47,7 @@ and add these lines:
 `pip install <package name>`
 
 ### Install all packages needed to run hatchling
+`pip install -r requirements.txt`
 
 
 ### Leave environment
