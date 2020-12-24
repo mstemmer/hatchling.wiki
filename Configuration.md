@@ -1,3 +1,5 @@
+## Default python version
+
 By default the RaspberryPie runs on python2. 
 
 Check by just writing `python` into your command line.  
@@ -10,4 +12,23 @@ Since I personally find this annoying, I changed the default python to python3.
 Now whenever you type `python`, python3 is executed from `/usr/lib/python3/`  
 The same is then also true for related tools like pip/pip3, since it is located in the same library.
 
+## Setup Hardware Pins
 
+The pins of the RaspberryPie are set to input by default. 
+
+To find out your pin configuration run this command in the terminal:
+
+`gpio readall`
+
+In order to avoid annoying hardware issues at system boot,
+set your used pins to output and adjust their default status.  
+I set all my used pins to putput (op) and pulled them low (dl).
+Only the latch pin of the LED/Buzzer driver I pulled high (dh).
+
+You can adjust these as you wish, depending on your setup.  
+*Note: The pin numbering here is in BCM format.*
+
+To change the configuration, go to `/boot/config.txt`
+and add these lines:  
+`gpio=17,22,5,6,13,19,26,18,23,24,25,12,16,20,21=op,dl`  
+`gpio=27=op,dh`
