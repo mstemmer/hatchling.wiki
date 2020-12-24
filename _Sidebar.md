@@ -1,8 +1,9 @@
   * [Home](./Home)
+  * [Configuration](./Configuration)
   * [Hardware](./Hardware)
       * [Controller](./Controller)
   * [Software](./Software)
-      * [Configuration](./Configuration)
+      
 
 
 
