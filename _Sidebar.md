@@ -2,6 +2,7 @@
   * [Hardware](./Hardware)
       * [Controller](./Controller)
   * [Software](./Software)
+      *[Configuration](./Configuration)
 
 
 
