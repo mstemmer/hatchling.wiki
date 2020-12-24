@@ -1,7 +1,7 @@
   * [Home](./Home)
   * [Configuration](./Configuration)
       * [Python](./Python)
-      * [Pin Setup](./Pin Setup)
+      * [Pin Setup](./Pin_Setup)
   * [Hardware](./Hardware)
       * [Controller](./Controller)
   * [Software](./Software)
