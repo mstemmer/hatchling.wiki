@@ -49,7 +49,6 @@ and add these lines:
 ### Install all packages needed to run hatchling
 `pip install -r requirements.txt`
 
-
 ### Leave environment
 `deactivate`
 
