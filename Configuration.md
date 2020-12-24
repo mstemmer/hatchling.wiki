@@ -3,7 +3,7 @@
 By default the RaspberryPie runs on python2. 
 
 Check which python versions you have installed by  
-either running `python` and `python3 `into your command line.  
+either running `python` and `python3` in your command line.  
 
 Hatchling is written in python3 (3.7 and above) so every command should be `python3` instead of `python`.  
 *Note: You need at least python3.7 on your raspberry. If you have an older version you might want to consider [reinstalling your OS](https://www.raspberrypi.org/software/).*
