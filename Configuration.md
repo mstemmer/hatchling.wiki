@@ -1,3 +1,5 @@
+All these configurations are optional, but I found them quite useful.
+
 ## Default python version
 
 By default the RaspberryPi runs on python2. 
