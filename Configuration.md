@@ -1,6 +1,6 @@
 ## Default python version
 
-By default the RaspberryPie runs on python2. 
+By default the RaspberryPi runs on python2. 
 
 Check which python versions you have installed by  
 either running `python` and `python3` in your command line.  
