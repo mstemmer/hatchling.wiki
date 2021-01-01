@@ -6,3 +6,9 @@ Although not fully needed, I decided to have constant fresh air supply and added
 Humidity & Temperature is constantly measured with two DHT-22 sensors. Temperature is then adjusted automatically via a PID controlled heater using a PWM in combination with a MOSFET.
 
 ![](https://github.com/mstemmer/hatchling/blob/main/docs/overview_incubator.svg)
+
+
+![](https://github.com/mstemmer/hatchling/blob/main/docs/images/incubuator_1.jpg)
+
+
+![](https://github.com/mstemmer/hatchling/blob/main/docs/images/incubator_2.jpg)
