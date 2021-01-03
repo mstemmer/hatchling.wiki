@@ -4,6 +4,9 @@ For this reason I decided to spawn distinct processes:
 1. The Controller (controller.py); only dedicated to measure Temperature & Humidity, adjusting the heater with a software PID controller to the set points and adjusting the status LEDs and buzzer.
 2. The Brood Lord (brood_lord.py); reads the incubation program and schedules the set point changes; it also schedules the egg turning
 3. The Output (output.py); collects all the data from the controller via a process queue and writes it into a csv file.
+<br/><br/>
+I also wanted to be able to resume the incubation program, in case the incubator has to be switched off in between or some problems arise. Therefore the `--init` flag writes the start time into time_init.json. When the flag is not used, the program resumes from that time point.
+
 
 ## PID control
 This was probably the most tricky part. It took me quite long the implement the PID controller, because I didn't just want to buy a hardware solution. I tried a few different packages, but then found [simple-pid](https://github.com/m-lundberg/simple-pid). It works nicely and comes with great options. Check out their [page](https://github.com/m-lundberg/simple-pid)!
