@@ -8,7 +8,7 @@ The stepper motor runs on 1.5A and has a step angle of 1.80°. It is powerful en
 
 [Look here for more details on how to setup the motor.](https://www.rototron.info/raspberry-pi-stepper-motor-tutorial/)  
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/>
 
 For the last days of incubation, the eggs do not need to be rolled anymore and need a flat surface for hatching. Therefore I made a little cage, which I can then just place on top of the roller.
 
