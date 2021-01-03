@@ -19,7 +19,7 @@ Features:
 * reports current values via dash
 
 ## Quick start
-make sure you run python3 (>=3.7) (see Configuration) [Configuration](./Configuration)  
+make sure you run python3 (>=3.7) (see [Configuration](./Configuration) )
 
 ```
 python -m venv hatch_env
