@@ -1,6 +1,7 @@
   * [Home](./Home)
   * [Configuration](./Configuration)
   * [Hardware](./Hardware)
+      * [Incubator](./Incubator)
       * [Heater](./Heater)
       * [Egg-Roller](./Egg-Roller)
       * [Controller](./Controller)
