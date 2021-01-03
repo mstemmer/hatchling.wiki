@@ -32,4 +32,5 @@ The LEDs and buzzer are controlled via a 74HC595 shift register. The update of t
 ## Plotly Dash
 This is just a super helpful resource to easily create beautiful web interfaces. I just scratched the surface so far, but I already like it a lot. Just so much simpler than creating a GUI with Qt or something similar and it is already running in the browser, so easily accessible from basically everywhere. Look [here](https://dash.plotly.com/) for more info.  
 I found it easier to run this server independently to hatchling, so there are no conflicts. Also it is not needed, but highly recommended. However, hatchling runs just fine without dash and there are still the LEDs and the command line terminal to see all the values.   
-So, Dash is setup to monitor the hatchling output csv file calls its values. I changed the default IP of the server to 0.0.0.0 in order to spawn the server as local host. This way one can access the page easily from another device using the IP of the RaspberryPi and port 8050. 
+So, Dash is setup to monitor the hatchling output csv file calls its values. I changed the default IP of the server to 0.0.0.0 in order to spawn the server as local host. This way one can access the page easily from another device using the IP of the RaspberryPi and port 8050.  
+The server continuously updates and so data can be monitored live. 
