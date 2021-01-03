@@ -18,7 +18,7 @@ Features:
 * runs safely for days without burning down the house...
 * reports current values via plotly dash
 
-## Quick start
+## Run hatchling
 make sure you run python3 (>=3.7) (see [Configuration](./Configuration) )
 
 ```
@@ -39,4 +39,6 @@ optional arguments:
               elephant. See inc_program.json
   --silent    Deactivate the alarm buzzer
 ```
+## Setup the script to work with your hardware
 
+`settings.json`: here you find everything necessary to specify your GPIO pins (BCM format), LED/Buzzer [modes](./Software), data output folder, PID parameters & number of steps for your stepper motor
