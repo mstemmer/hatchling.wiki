@@ -44,7 +44,7 @@ optional arguments:
 <img align="right" src="https://github.com/mstemmer/hatchling/blob/main/docs/images/dash_4.png" width = 640 hight = 480>
  
 Plotly dash provides an excellent platform to create simple UIs in the browser. This makes life so much easier! It looks great, is python based and running in the browser means that it can be accessed my all your devices in your network. With dash, you can monitor hatchling basically from everyhwere, if you setup an additional VPN.  
-<br/><br/>
+<br/><br/><br/><br/>
 Run the dash server with:  
 `python monitor.py --input <data-folder/data-file.csv>`
 The server is set up to run as local host. So in order access the page. Type the IP of your Raspberry in your browser of your end device and use port 8050 (e.g.: 192.169.168:8050).  
