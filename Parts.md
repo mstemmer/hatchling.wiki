@@ -2,7 +2,7 @@
 
 ## Temperature & Humidity Sensor
 The DHT22 is quite accurate, cheap and easy to use. See here for more [details](https://www.rototron.info/dht22-tutorial-for-raspberry-pi/). I chose the model from [AZDelivery](https://www.az-delivery.de/en/products/dht22-temperatursensor-modul?_pos=3&_sid=aaa7fa5bf&_ss=r). It already has the necessary resistor installed and is ready to use. Run it on 5V to get more reliable reading.
-The good thing about this sensor is that it can read both Temp & Humidity, but only once every two seconds. I am using two sensors and read alternative, so I get read values every second. For best PID control, faster reading would be better and more accurate. So maybe the one-wire DS18B20 sensor might be better, but only reads temperature...guess will try at one point.
+The good thing about this sensor is that it can read both Temp & Humidity, but only once every two seconds. I am using two sensors and poll them alternatively, so I get read values every second. For best PID control, faster reading would be better and more accurate. So maybe the one-wire DS18B20 sensor might be better, but only reads temperature...guess will try at one point.
 
 ## Stepper Motor
 I purchased a simple stepper motor with 1.5A from Stepperonline. See data-sheet in the docs folder. It can be nicely controlled via the [DRV8825](https://www.az-delivery.de/en/products/drv8825-schrittmotor-treiber-modul-mit-kuhlkorper) driver. Have a look [here](https://www.rototron.info/raspberry-pi-stepper-motor-tutorial/) for a very detailed explanation.
