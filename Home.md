@@ -1,4 +1,4 @@
-Welcome to the hatchling wiki!
+**Welcome to the hatchling!**
 
 # Hatchling - brooding chicken eggs the fancy way
 
