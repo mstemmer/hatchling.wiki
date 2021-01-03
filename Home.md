@@ -39,6 +39,19 @@ optional arguments:
               elephant. See inc_program.json
   --silent    Deactivate the alarm buzzer
 ```
-## Setup the script to work with your hardware
+# Setup
 
-`settings.json`: here you find everything necessary to specify your [GPIO](./Configuration) pins (BCM format), LED/Buzzer [modes](./Software), data output folder, PID [parameters](./Software) & number of steps for your stepper [motor](./Egg-Roller)
+## Hardware & status modes
+`settings.json`: here you find everything necessary to specify your [GPIO](./Configuration) pins (BCM format), LED/Buzzer [modes](./Software), data output folder, PID [parameters](./Software) & number of steps for your stepper [motor](./Egg-Roller).
+
+## Incubation program
+`inc_program.json`: use this json file to specify your incubation program. You can adjust or add more programs here, callable by the `--species` flag.  
+### Same values
+If you want just run the same Temperature & Humidity then just specify the `default_phase` field and set `phases=1`.  
+### Changing values
+For more phases, add them to `next_phase` and increase the `phases` number.  
+Then you also need to specify when these next phases should be activated. Use the `phase_changes` field for that. The values are in days.
+### Move eggs
+Specify if you want the eggs to be moved at all with setting `activate_move_eggs` to either 1 or 0.  
+`days_move_eggs`: How many days the eggs should be moved.  
+`interval_move_eggs`: Move eggs every x hours.  
