@@ -1,4 +1,10 @@
+
 ## Overview
+Jump to:  
+[PID Control](#PID-Control)
+[Status LEDs](#Status-LEDs)
+[Plotly Dash](#Plotly-Dash)
+
 The idea of the software was to keep it as modular as possible for future extensions and keep it as basic as possible, since it is an ongoing Python learning project.  
 For this reason I decided to spawn distinct processes:  
 1. The Controller (controller.py); only dedicated to measure Temperature & Humidity, adjusting the heater with a software PID controller to the set points and adjusting the status LEDs and buzzer.
@@ -23,3 +29,4 @@ To start off, you should start warming up the incubator without any PID control 
 ## Status LEDs
 The LEDs and buzzer are controlled via a 74HC595 shift register. The update of the shift register uses a decimal system, which encodes the different modes. Find the encoding table under the docs/ and [here](https://github.com/mstemmer/hatchling/blob/main/docs/LED_config.tsv).
 
+## Plotly Dash
