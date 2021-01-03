@@ -1,1 +1,1 @@
-jj
+The idea of the software was to keep it as modular as possible for future extensions and keep it as basic as possible, since it is a Python learning project. 
