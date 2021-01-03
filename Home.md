@@ -63,4 +63,4 @@ The `--init` flag starts a new incubation. While the default mode is to resume f
 `--silent` deactivates the buzzer. This is great for testing the incubator and maybe also for the initial heat up. You can then just wait until the incubator reached the set point and then just restart hatchling without the `--silent` flag to activate the alarm buzzer.
 
 ## PID tuning
-Use the --fixed_dc flag to specify a fixed duty cycle for your heater. This will be important when building a new incubator and tuning the PID parameters. See the [PID](./Software) section for more info.
+Use the `--fixed_dc` flag to specify a fixed duty cycle for your heater. This will be important when building a new incubator and tuning the PID parameters. See the [PID](./Software) section for more info.
