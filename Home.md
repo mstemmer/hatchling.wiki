@@ -59,7 +59,7 @@ The server is set up to run as local host. So in order access the page, type the
 If you want just run the same Temperature & Humidity then just specify the `default_phase` field and set `phases=1`.  
 ### Changing values
 For more phases, add them to `next_phase` and increase the `phases` number.  
-Then you also need to specify when these next phases should be activated. Use the `phase_changes` field for that. The values are in days.
+Then you also need to specify when these next phases should be activated. Use the `phase_changes` field for that. The values are in days. E.g.: for chicken eggs the Temperature has to changed after day 17 and the humidity after day 18 --> 3 phases in total.
 ### Move eggs
 Specify if you want the eggs to be moved at all with setting `activate_move_eggs` to either 1 or 0.  
 `days_move_eggs`: How many days the eggs should be moved.  
@@ -69,7 +69,7 @@ Specify if you want the eggs to be moved at all with setting `activate_move_eggs
 The `--init` flag starts a new incubation. While the default mode is to resume from original time point, saved in time_init.json. This was setup as a precaution, in case something goes wrong during the long run time.
 
 ## Silent mode
-`--silent` deactivates the buzzer. This is great for testing the incubator and maybe also for the initial heat up. You can then just wait until the incubator reached the set point and then just restart hatchling without the `--silent` flag to activate the alarm buzzer.
+`--silent` deactivates the buzzer. This is great for testing the incubator and maybe also for the initial heat up. You can then just wait until the incubator reached the set point and then restart hatchling without the `--silent` flag to activate the alarm buzzer.
 
 ## PID tuning
 Use the `--fixed_dc` flag to specify a fixed duty cycle for your heater. This will be important when building a new incubator and tuning the PID parameters. See the [PID](./Software) section for more info.
