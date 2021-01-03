@@ -3,9 +3,13 @@ The idea of the software was to keep it as modular as possible for future extens
 For this reason I decided to spawn distinct processes:  
 1. The Controller (controller.py); only dedicated to measure Temperature & Humidity, adjusting the heater with a software PID controller to the set points and adjusting the status LEDs and buzzer.
 2. The Brood Lord (brood_lord.py); reads the incubation program and schedules the set point changes; it also schedules the egg turning
-3. The Output (output.py); collects all the data from the controller via a process queue and writes it into a csv file.
-<br/><br/>
+3. The Output (output.py); collects all the data from the controller via a process queue and writes it into a csv file.  
+<br/>
 I also wanted to be able to resume the incubation program, in case the incubator has to be switched off in between or some problems arise. Therefore the `--init` flag writes the start time into time_init.json. When the flag is not used, the program resumes from that time point.
+<br/><br/>
+All the variables needed for hatchling are stored in json files. So there is no need to tweak the python code right away.  
+`settings.json` contains all the hardware related info. The GPIO pins (BCM format), the names of the the data folder and output csv file, the LED/buzzer status modes, PID parameters and number of steps the motor should turn.  
+The LED status section defines when the LEDs should switch from green to blue to red to red + buzzer. They work on either too high or too low values. E.g.: green=0.25; LED=green, if temperature between +- 0.25°C around set point.
 
 
 ## PID control
