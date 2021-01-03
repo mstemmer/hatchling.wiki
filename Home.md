@@ -73,3 +73,6 @@ The `--init` flag starts a new incubation. While the default mode is to resume f
 
 ## PID tuning
 Use the `--fixed_dc` flag to specify a fixed duty cycle for your heater. This will be important when building a new incubator and tuning the PID parameters. See the [PID](./Software) section for more info.
+
+## Note 
+So far this has been running smoothly for me. Make sure though that everything is soldered and insulated correctly. Don't run hatchling when you are away! Keep an eye on the heating element!
