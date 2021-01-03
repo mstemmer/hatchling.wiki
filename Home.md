@@ -7,16 +7,16 @@ This DIY project simply started off with wanting to learn python and basic hardw
 <img align="right" src="https://github.com/mstemmer/hatchling/blob/main/docs/chicken_control.png" width = 320 hight = 240>
 
 Features:
-* works on any raspberry pie & possibly other controllers
-* uses cheap off the shelve or recycled parts
+* works on any RaspberryPi & possibly other controllers
+* uses cheap off the shelf or recycled parts
 * PID controlled temperature
 * simple status reporting of correct temperature & humidity via LEDs
-* accustic warning, when values are far off the set points
+* acoustic warning, when values are far off the set points
 * automatic turning of eggs
 * easy to use via CLI
 * flexible incubation programs for other species (e.g.: ducks, quails, ...)
-* runs savely for days without burning down the house...
-* reports current values via dash
+* runs safely for days without burning down the house...
+* reports current values via plotly dash
 
 ## Quick start
 make sure you run python3 (>=3.7) (see [Configuration](./Configuration) )
