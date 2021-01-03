@@ -63,6 +63,7 @@ If you want just run the same Temperature & Humidity then just specify the `defa
 For more phases, add them to `next_phase` and increase the `phases` number.  
 Then you also need to specify when these next phases should be activated. Use the `phase_changes` field for that. The values are in days. E.g.: for chicken eggs the Temperature has to changed after day 17 and the humidity after day 18 --> 3 phases in total.
 ### Move eggs
+<img align="right" src="https://github.com/mstemmer/hatchling/blob/main/docs/images/roller_3.jpg" width = 320 hight = 280>
 Specify if you want the eggs to be moved at all with setting `activate_move_eggs` to either 1 or 0.  
 `days_move_eggs`: How many days the eggs should be moved.  
 `interval_move_eggs`: Move eggs every x hours.  
