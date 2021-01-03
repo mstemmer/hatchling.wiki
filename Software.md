@@ -1,6 +1,7 @@
 
 ## Overview
 Jump to:  
+[Sensors](#Sensors) 
 [PID Control](#PID-Control)  
 [Status LEDs](#Status-LEDs)  
 [Plotly Dash](#Plotly-Dash)  
@@ -18,6 +19,8 @@ All the variables needed for hatchling are stored in json files. So there is no 
 `settings.json` contains all the hardware related info. The GPIO pins (BCM format), the names of the the data folder and output csv file, the LED/buzzer status modes, PID parameters and number of steps the motor should turn.  
 The LED status section defines when the LEDs should switch from green to blue to red to red + buzzer. They work on either too high or too low values. E.g.: green=0.25; LED=green, if temperature between +- 0.25°C around set point.
 
+## Sensors
+I use two DHT22 sensors. This type of sensor needs a 2 second sleep time, so in order to increase speed, I poll them alternately. So, I get values every second. 
 
 ## PID control
 This was probably the most tricky part. It took me quite long the implement the PID controller, because I didn't just want to buy a hardware solution. I tried a few different packages, but then found [simple-pid](https://github.com/m-lundberg/simple-pid). It works nicely and comes with great options. Check out their [page](https://github.com/m-lundberg/simple-pid)!
