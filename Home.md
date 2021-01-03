@@ -42,7 +42,7 @@ optional arguments:
 ```
 ## Run the data monitoring server
 
-<img align="right" src="https://github.com/mstemmer/hatchling/blob/main/docs/images/dash_2.png" width = 640 hight = 480>
+<img align="right" src="https://github.com/mstemmer/hatchling/blob/main/docs/images/dash_3.png" width = 640 hight = 480>
 
 # Setup
 ## Hardware & status modes
