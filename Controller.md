@@ -24,7 +24,7 @@ In the beginning I used a cheap LED power supply to run the controller and I alw
 <img align="right" src="https://github.com/mstemmer/hatchling/blob/main/docs/images/controller_7.jpg" width = 640 hight = 480>
 Luckily I had access to a laser cutter, which is just great to make beautiful  boxes out of wood. Wherever needed, I cut little vents to allow better cooling of the devices. The MOSFET can get a bit warmer, so it is attached to a heat sink and a 12V fan in the back. The warm air can then flow out at the top of the box. The other top vent is just above the stepper driver, which also can heat up a bit. But since it is not running all the time. No extra cooling is needed and a little heat sink is just fine. The side vent is where the alarm buzzer is located.
 
-<br/><br/><br/><br/><br/><br/>
+<br/><br/><br/>
 
 ## Circuit
 <img align="right" src="https://github.com/mstemmer/hatchling/blob/main/docs/images/circuit.png" width = 640 hight = 480>
