@@ -20,7 +20,7 @@ All the variables needed for hatchling are stored in json files. So there is no 
 The LED status section defines when the LEDs should switch from green to blue to red to red + buzzer. They work on either too high or too low values. E.g.: green=0.25; LED=green, if temperature between +- 0.25°C around set point.
 
 ## Sensors
-I use two DHT22 sensors. This type of sensor needs a 2 second sleep time, so in order to increase speed, I poll them alternately. So, I get values every second. 
+I use two DHT22 sensors. This type of sensor needs a 2 second sleep time, so in order to increase speed, I poll them alternately. So, I get values every second. The sensors sometime dont read correctly and output values that dont make any sense. So I am filtering the far off values. Sometimes there are also read failures due to the hardware. I tried to catch all these errors in the python script in order to ensure smooth running. It is important that this incubator runs for 3 weeks without interruption.
 
 ## PID control
 This was probably the most tricky part. It took me quite long the implement the PID controller, because I didn't just want to buy a hardware solution. I tried a few different packages, but then found [simple-pid](https://github.com/m-lundberg/simple-pid). It works nicely and comes with great options. Check out their [page](https://github.com/m-lundberg/simple-pid)!
