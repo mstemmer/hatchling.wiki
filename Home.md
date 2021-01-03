@@ -40,4 +40,3 @@ optional arguments:
   --silent    Deactivate the alarm buzzer
 ```
 
-**Detailed information on usage, software, PID tuning & hardware can be found [here](https://github.com/mstemmer/hatchling/wiki)**
