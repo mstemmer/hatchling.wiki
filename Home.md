@@ -40,7 +40,6 @@ optional arguments:
   --silent    Deactivate the alarm buzzer
 ```
 # Setup
-
 ## Hardware & status modes
 `settings.json`: here you find everything necessary to specify your [GPIO](./Configuration) pins (BCM format), LED/Buzzer [modes](./Software), data output folder, PID [parameters](./Software) & number of steps for your stepper [motor](./Egg-Roller).
 
