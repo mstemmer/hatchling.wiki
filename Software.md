@@ -4,6 +4,7 @@ Jump to:
 [PID Control](#PID-Control)  
 [Status LEDs](#Status-LEDs)  
 [Plotly Dash](#Plotly-Dash)  
+[Multiple Processes](#Multiple-Processes)  
 
 The idea of the software was to keep it as modular as possible for future extensions and keep it as basic as possible, since it is an ongoing Python learning project.  
 For this reason I decided to spawn distinct processes:  
@@ -34,3 +35,6 @@ This is just a super helpful resource to easily create beautiful web interfaces.
 I found it easier to run this server independently to hatchling, so there are no conflicts. Also it is not needed, but highly recommended. However, hatchling runs just fine without dash and there are still the LEDs and the command line terminal to see all the values.   
 So, Dash is setup to monitor the hatchling output csv file calls its values. I changed the default IP of the server to 0.0.0.0 in order to spawn the server as local host. This way one can access the page easily from another device using the IP of the RaspberryPi and port 8050.  
 The server continuously updates and so data can be monitored live. 
+
+## Multiple Processes
+Personally, I run my RaspberryPi only in CLI mode and access it via ssh from another Linux machine. This way I dont need a monitor or keyboard attached to it and just need a power plug to run the incubator. To make sure hatchling keeps on running when disconnecting, it should be run in the background. I am a big fan of `tmux` to manage various processes. So you can then start hatchling in one and the dash monitor in another `tmux` window. After that you can detach from the session and reconnected whenever needed. 
