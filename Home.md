@@ -50,6 +50,8 @@ Run the dash server with:
 The server is set up to run as local host. So in order access the page, type the IP of your RaspberryPi in your browser of your end device and use port 8050 (e.g.: 192.169.168:8050). See more info under the [Software](./Software) section.
 
 # Setup
+<img align="right" src="https://github.com/mstemmer/hatchling/blob/main/docs/images/controller_6.jpg" width = 320 hight = 240>
+
 ## Hardware & status modes
 `settings.json`: here you find everything necessary to specify your [GPIO](./Configuration) pins (BCM format), LED/Buzzer [modes](./Software), data output folder, PID [parameters](./Software) & number of steps for your stepper [motor](./Egg-Roller). See the [Software](./Software) section for more info.
 
