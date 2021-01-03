@@ -58,7 +58,7 @@ The server is set up to run as local host. So in order access the page, type the
 ## Incubation program
 `inc_program.json`: use this json file to specify your incubation program. You can adjust or add more programs here, callable by the `--species` flag.  
 ### Same values
-If you want just run the same Temperature & Humidity then just specify the `default_phase` field and set `phases=1`.  
+If you just want to incubate with constant Temperature & Humidity, then just specify the `default_phase` field and set `phases=1`.  
 ### Changing values
 For more phases, add them to `next_phase` and increase the `phases` number.  
 Then you also need to specify when these next phases should be activated. Use the `phase_changes` field for that. The values are in days. E.g.: for chicken eggs the Temperature has to changed after day 17 and the humidity after day 18 --> 3 phases in total.
