@@ -13,6 +13,9 @@ I found an old Dell PSU which i converted. I removed the unnecessary power lines
 ## MOSFET
 After trying a few, I chose the IRLZ34N MOSFET to control my heating element. It is powerful enough to switch the 150 Watt heater and has a low enough gate voltage to be controlled via the RaspberryPi. The 3.3V of the GPIO pins are not enough though to fully switch the MOSFET under load. Therefore a amplify the gate voltage to 5V. Then it runs fine. It gets a bit warm and so I installed a heat sink and 12V mini-Fan on its back. 
 
+## RaspberryPi Hardware Starter kit
+I can highly recommend getting some of the [Freenove](http://www.freenove.com/) starter kits. The come with all the necessary parts to start up your new DIY project and are great, when you are new to this world like I was. The kits also come with good tutorials for both hardware and software setup.
+
 ## Further reading
 
 | Part | Description |
