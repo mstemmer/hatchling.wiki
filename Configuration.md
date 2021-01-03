@@ -10,7 +10,7 @@ either running `python` and `python3` in your command line.
 Hatchling is written in python3 (3.7 and above) so every command should be `python3` instead of `python`.  
 *Note: You need at least python3.7 on your raspberry. If you have an older version you might want to consider [reinstalling your OS](https://www.raspberrypi.org/software/).*
 
-Since I personally find this annoying, I changed the default python to python3.  
+Since I mainly work with python3, I changed the default python to python3.  
 [Here](https://linuxconfig.org/how-to-change-from-default-to-alternative-python-version-on-debian-linux) is a good instruction on how to do this on Linux machines  
 
 Now whenever you type `python`, python3 is executed from `/usr/lib/python3/`  
