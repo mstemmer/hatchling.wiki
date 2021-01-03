@@ -17,7 +17,7 @@ The DRV8825 stepper driver has to be adjusted to respective stepper motor in use
 In the beginning I used a cheap LED power supply to run the controller and I always had issues: MOSFET was overheating, stepper driver was working strangely etc.. Once I switched to a PC-PSU, this was solved! Guess it is just more steady in its output. I found an old Dell PSU, which is great for conversion. It has a test-button; once pressed the PSU turns on, without a mainboard attached. So no rewiring is needed as for most of the other models. Please be very careful when working with PSUs! The capacitors can contain deadly high voltage!
 
 <img align="right" src="https://github.com/mstemmer/hatchling/blob/main/docs/images/controller_3.jpg" width = 640 hight = 480>
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ## Housing
 <img align="right" src="https://github.com/mstemmer/hatchling/blob/main/docs/images/controller_2.jpg" width = 640 hight = 480>
