@@ -40,6 +40,10 @@ optional arguments:
   --silent     Deactivate the alarm buzzer
   --fixed_dc   Ignores PID controller and sets heater to fixed duty cycle.
 ```
+## Run the data monitoring server
+
+<img align="right" src="https://github.com/mstemmer/hatchling/blob/main/docs/images/dash_2.png" width = 640 hight = 480>
+
 # Setup
 ## Hardware & status modes
 `settings.json`: here you find everything necessary to specify your [GPIO](./Configuration) pins (BCM format), LED/Buzzer [modes](./Software), data output folder, PID [parameters](./Software) & number of steps for your stepper [motor](./Egg-Roller). See the [Software](./Software) section for more info.
