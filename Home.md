@@ -42,7 +42,7 @@ optional arguments:
 ```
 # Setup
 ## Hardware & status modes
-`settings.json`: here you find everything necessary to specify your [GPIO](./Configuration) pins (BCM format), LED/Buzzer [modes](./Software), data output folder, PID [parameters](./Software) & number of steps for your stepper [motor](./Egg-Roller).
+`settings.json`: here you find everything necessary to specify your [GPIO](./Configuration) pins (BCM format), LED/Buzzer [modes](./Software), data output folder, PID [parameters](./Software) & number of steps for your stepper [motor](./Egg-Roller). See the [Software](./Software) section for more info.
 
 ## Incubation program
 `inc_program.json`: use this json file to specify your incubation program. You can adjust or add more programs here, callable by the `--species` flag.  
