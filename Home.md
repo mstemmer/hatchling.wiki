@@ -30,14 +30,15 @@ pip install -r requirements.txt
 run hatchling with:  
 `python hatchling.py`
 ```
-usage: hatchling [-h] [--init] [--species] [--silent]
+usage: hatchling [-h] [--init] [--species] [--silent] [--fixed_dc]
 
 optional arguments:
-  -h, --help  show this help message and exit
-  --init      Start new incubation. Default: resume last incubation program
-  --species   Load species specific incubation program: chicken, quail,
-              elephant. See inc_program.json
-  --silent    Deactivate the alarm buzzer
+  -h, --help   show this help message and exit
+  --init       Start new incubation. Default: resume from last time point
+  --species    Load species specific incubation program: chicken, quail,
+               elephant. See inc_program.json
+  --silent     Deactivate the alarm buzzer
+  --fixed_dc   Ignores PID controller and sets heater to fixed duty cycle.
 ```
 # Setup
 ## Hardware & status modes
@@ -54,3 +55,12 @@ Then you also need to specify when these next phases should be activated. Use th
 Specify if you want the eggs to be moved at all with setting `activate_move_eggs` to either 1 or 0.  
 `days_move_eggs`: How many days the eggs should be moved.  
 `interval_move_eggs`: Move eggs every x hours.  
+
+## Initiate and resume
+The `--init` flag starts a new incubation. While the default mode is to resume from original time point, saved in time_init.json. This was setup as a precaution, in case something goes wrong during the long run time.
+
+## Silent mode
+`--silent` deactivates the buzzer. This is great for testing the incubator and maybe also for the initial heat up. You can then just wait until the incubator reached the set point and then just restart hatchling without the `--silent` flag to activate the alarm buzzer.
+
+## PID tuning
+Use the --fixed_dc flag to specify a fixed duty cycle for your heater. This will be important when building a new incubator and tuning the PID parameters. See the [PID](./Software) section for more info.
