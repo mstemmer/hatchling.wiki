@@ -1,9 +1,9 @@
 
 ## Overview
 Jump to:  
-[PID Control](#PID-Control)
-[Status LEDs](#Status-LEDs)
-[Plotly Dash](#Plotly-Dash)
+[PID Control](#PID-Control)  
+[Status LEDs](#Status-LEDs)  
+[Plotly Dash](#Plotly-Dash)  
 
 The idea of the software was to keep it as modular as possible for future extensions and keep it as basic as possible, since it is an ongoing Python learning project.  
 For this reason I decided to spawn distinct processes:  
