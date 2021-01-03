@@ -1,5 +1,5 @@
 ## Overview
-The idea of the software was to keep it as modular as possible for future extensions and keep it as basic as possible, since it is a Python learning project. 
+The idea of the software was to keep it as modular as possible for future extensions and keep it as basic as possible, since it is an ongoing Python learning project.  
 For this reason I decided to spawn distinct processes:  
 1. The Controller (controller.py); only dedicated to measure Temperature & Humidity, adjusting the heater with a software PID controller to the set points and adjusting the status LEDs and buzzer.
 2. The Brood Lord (brood_lord.py); reads the incubation program and schedules the set point changes; it also schedules the egg turning
