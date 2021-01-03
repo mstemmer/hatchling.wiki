@@ -4,7 +4,7 @@
       * [Heater](./Heater)
       * [Egg-Roller](./Egg-Roller)
       * [Controller](./Controller)
-      * [Parts & References](./Parts & References)
+      * [Parts & References](./Parts)
   * [Software](./Software)
       
 
