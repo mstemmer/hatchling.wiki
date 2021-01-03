@@ -41,4 +41,4 @@ optional arguments:
 ```
 ## Setup the script to work with your hardware
 
-`settings.json`: here you find everything necessary to specify your GPIO pins (BCM format), LED/Buzzer [modes](./Software), data output folder, PID parameters & number of steps for your stepper motor
+`settings.json`: here you find everything necessary to specify your GPIO pins (BCM format), LED/Buzzer [modes](./Software), data output folder, PID [parameters](./Software) & number of steps for your stepper [motor](./Egg-Roller)
