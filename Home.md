@@ -15,6 +15,7 @@ Features:
 * automatic turning of eggs
 * easy to use via CLI
 * flexible incubation programs for other species (e.g.: ducks, quails, ...)
+* creates log and data files
 * reports current values via plotly dash
 
 ## Run hatchling
